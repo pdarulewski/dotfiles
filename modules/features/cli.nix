@@ -34,9 +34,7 @@
       # misc
       # neofetch
       # onefetch
-      claude-code
       chafa
-      rectangle
       spicetify-cli
     ];
 

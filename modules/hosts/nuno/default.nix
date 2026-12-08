@@ -5,7 +5,7 @@
     includes = [
       den.aspects.configuration
       den.aspects.fonts
-      den.aspects.hardware-configuration
+      den.aspects.zen
     ];
   };
 }

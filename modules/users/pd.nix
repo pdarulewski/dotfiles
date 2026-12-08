@@ -6,6 +6,11 @@
       (den.batteries.user-shell "zsh")
 
       den.aspects.features
+
+      ({host, ...}:
+        if host.name == "nuno"
+        then den.aspects.wayland
+        else {})
     ];
   };
 }

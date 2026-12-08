@@ -63,6 +63,7 @@
         name = "dotfiles";
         packages = with pkgs; [
           alejandra
+          gcc
           inputs.python.legacyPackages.${system}.python312
           lua51Packages.luacheck
           luarocks

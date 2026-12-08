@@ -71,7 +71,7 @@
 
         user = {
           name = "Pawel Darulewski";
-          email = "pawel.darulewski@gmail.com";
+          email = "28163067+pdarulewski@users.noreply.github.com";
         };
       };
     };
