@@ -136,11 +136,11 @@
             kb_model = "";
             kb_options = "";
             kb_rules = "";
+            repeat_delay = 200;
 
             follow_mouse = 1;
             sensitivity = 0;
-
-            touchpad.natural_scroll = false;
+            touchpad.natural_scroll = true;
           };
         };
 
