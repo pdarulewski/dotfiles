@@ -1,5 +1,3 @@
--- hop anywhere in the file
-
 local M = {
 	"Dronakurl/injectme.nvim",
 	dependencies = {

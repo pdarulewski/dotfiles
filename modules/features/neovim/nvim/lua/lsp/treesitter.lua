@@ -15,7 +15,6 @@ M.config = function()
 		"comment",
 		"css",
 		"csv",
-		"dap_repl",
 		"diff",
 		"dockerfile",
 		"git_config",

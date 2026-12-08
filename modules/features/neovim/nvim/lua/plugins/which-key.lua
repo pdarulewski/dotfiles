@@ -92,11 +92,6 @@ M.config = function()
 		{ "<leader>R", group = "+rust" },
 		{ "<leader>Rd", "<cmd>RustLsp debuggables<cr>", desc = "rust" },
 
-		{ "<leader>h", group = "Hop" },
-		{ "<leader>hh", "<cmd>HopAnywhere<cr>", desc = "Hop Anywhere" },
-		{ "<leader>hw", "<cmd>HopWord<cr>", desc = "Hop Word" },
-		{ "<leader>hc", "<cmd>HopChar1<cr>", desc = "Hop Char" },
-
 		{ "<leader>d", group = "+dap" },
 		{ "<leader>du", "<cmd>DapViewToggle<cr>", desc = "Toggle UI" },
 		{ "<leader>dt", "<cmd>lua require('dap').toggle_breakpoint()<cr>", desc = "Breakpoint" },
