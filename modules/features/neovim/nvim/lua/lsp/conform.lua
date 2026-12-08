@@ -42,7 +42,7 @@ M.config = function()
 	})
 
 	conform.formatters.codespell = {
-		prepend_args = { "--config", "/Users/pd/.config/codespell/setup.cfg" },
+		prepend_args = { "--config", os.getenv("XDG_CONFIG_HOME") .. "/codespell/setup.cfg" },
 	}
 
 	conform.formatters["goimports-reviser"] = {
@@ -55,7 +55,7 @@ M.config = function()
 	conform.formatters.taplo = {
 		inherit = false,
 		command = "taplo",
-		args = { "format", "--config", "/Users/pd/.config/taplo/taplo.toml", "-" },
+		args = { "format", "--config", os.getenv("XDG_CONFIG_HOME") .. "/taplo/taplo.toml", "-" },
 	}
 
 	vim.api.nvim_create_autocmd("BufWritePost", {

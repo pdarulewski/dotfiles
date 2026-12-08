@@ -36,7 +36,8 @@ M.config = function()
 		end,
 	})
 
-	lint.linters.markdownlint.args = { "--config", "/Users/pd/.config/markdownlint/markdownlint.json", "--" }
+	lint.linters.markdownlint.args =
+		{ "--config", os.getenv("XDG_CONFIG_HOME") .. "/markdownlint/markdownlint.json", "--" }
 
 	lint.linters.sqlfluff.args = {
 		"lint",

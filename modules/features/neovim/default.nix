@@ -1,8 +1,8 @@
 {inputs, ...}: {
   den.aspects.neovim.homeManager = {config, ...}: let
     # Live editing (requires rebuild only when switching modes):
-    # nvimDir = "${config.home.homeDirectory}/dev/github.com/pdarulewski/dotfiles/main/home/programs/neovim/nvim";
-    nvimDir = "${inputs.self}/modules/features/neovim/nvim";
+    nvimDir = "${config.home.homeDirectory}/dev/github.com/pdarulewski/dotfiles/main/modules/features/neovim/nvim";
+    # nvimDir = "${inputs.self}/modules/features/neovim/nvim";
   in {
     programs.neovim = {
       enable = true;
